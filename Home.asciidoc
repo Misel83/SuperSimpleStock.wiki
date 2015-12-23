@@ -1,0 +1,3 @@
+# SuperSimpleStock
+Should be imported like maven project.
+All requested functions are provided by service StockService.java. Functionality of service can be demonstrated by performing JUnit tests in StockServiceTest.java.
